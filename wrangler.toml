@@ -4,5 +4,5 @@ compatibility_date = "2026-12-05"
 # 站点直接以仓库根目录作为静态资源发布：index.html、data.js、local-api.js、teach.html、uploads/、static/
 [assets]
 directory = "./"
-# 保留 .html 原样地址，不做自动跳转/改写
-html_handling = "none"
+# 默认策略：/ 命中 index.html，xxx.html 自动跳到无后缀路径（浏览器跟随即可）
+html_handling = "auto-trailing-slash"
